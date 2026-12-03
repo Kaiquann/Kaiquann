@@ -11,6 +11,7 @@ I build C# and ASP.NET Core applications, REST APIs, and SQL Server backends, al
 [![Portfolio](https://img.shields.io/badge/Portfolio-kleft.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kleft.me)
 [![EpiRead](https://img.shields.io/badge/EpiRead-Ebook_Platform-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white)](https://epiread.onrender.com)
 [![Hotel Platform](https://img.shields.io/badge/Hotel_Platform-Live_Demo-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://hotel.kleft.me)
+[![Filora](https://img.shields.io/badge/Filora-PDF_Editor-21483D?style=for-the-badge&logo=render&logoColor=white)](https://filora-wlyx.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Kaiquann-181717?style=for-the-badge&logo=github)](https://github.com/Kaiquann)
 [![Email](https://img.shields.io/badge/Email-kaiquan3011%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaiquan3011@gmail.com)
 
@@ -25,6 +26,7 @@ I build C# and ASP.NET Core applications, REST APIs, and SQL Server backends, al
 - Explore my work at [kleft.me](https://kleft.me)
 - Try my ebook management system at [epiread.onrender.com](https://epiread.onrender.com)
 - View my hotel platform at [hotel.kleft.me](https://hotel.kleft.me)
+- Edit PDFs in your browser or on your phone with [Filora](https://filora-wlyx.onrender.com)
 - Outside of development, I enjoy badminton
 
 ## Experience
@@ -74,7 +76,7 @@ November 2023 – January 2024 · Kuala Lumpur
 | Project | Description | Link |
 | --- | --- | --- |
 | **KYFI** | A Flutter personal finance app for tracking income, expenses, budgets, bills, and shared costs, with monthly PDF reports. | [Android on GitHub](https://github.com/Kaiquann/kyfi-downloads/releases/latest) |
-| **Filora** | An offline PDF and document editor for Windows and mobile. Annotate, reorder, and merge PDFs, and turn photos into PDFs. | [Windows on GitHub](https://github.com/Kaiquann/filora-desktop-downloads/releases/latest) · [Android on GitHub](https://github.com/Kaiquann/filora-app-downloads/releases/latest) |
+| **Filora** | An offline PDF and document editor for the web, Windows, and phones. Annotate, reorder, and merge PDFs, and turn photos into PDFs. Install it on Android or iPhone straight from the browser, no app store needed. | [Try it online](https://filora-wlyx.onrender.com) · [Windows on GitHub](https://github.com/Kaiquann/filora-desktop-downloads/releases/latest) · [Android on GitHub](https://github.com/Kaiquann/filora-app-downloads/releases/latest) |
 | **Nestly** | A student housing finder for comparing rooms near campus by budget and saving listings. Built with ASP.NET Core MVC, EF Core, and MySQL. | [View Nestly](https://kleft.me/projects/nestly) |
 
 ### Portfolio & Demos
@@ -84,6 +86,7 @@ November 2023 – January 2024 · Kuala Lumpur
 | **Kleft Portfolio** | My portfolio, selected work, and developer profile. | [Visit kleft.me](https://kleft.me) |
 | **EpiRead** | A full-stack ebook management system for organizing, discovering, uploading, and reading digital books. | [Launch EpiRead](https://epiread.onrender.com) |
 | **Hotel Platform** | A full-stack hotel web application and live product demo. | [Visit hotel.kleft.me](https://hotel.kleft.me) |
+| **Filora** | An offline PDF and document editor that installs on your phone from the browser. | [Launch Filora](https://filora-wlyx.onrender.com) |
 
 ## Skills
 
