@@ -88,6 +88,20 @@ November 2023 – January 2024 · Kuala Lumpur
 | **Hotel Platform** | A full-stack hotel web application and live product demo. | [Visit hotel.kleft.me](https://hotel.kleft.me) |
 | **Filora** | An offline PDF and document editor that installs on your phone from the browser. | [Launch Filora](https://filora-wlyx.onrender.com) |
 
+## Live Projects
+
+<!-- live-projects:start -->
+| Project | What it is | Status | Last update | Links |
+| --- | --- | --- | --- | --- |
+| **Filora** | An offline PDF and document editor for the web, Windows, and phones. | 🟢 Active | Dec 3, 2026 | [Live](https://filora-wlyx.onrender.com) · [Case study](https://kleft.me/projects/filora) |
+| **Nestly** | A student housing finder for comparing rooms near campus by budget. | 🟡 Slowing | Nov 14, 2026 | [Live](https://nestly.kleft.me) · [Case study](https://kleft.me/projects/nestly) |
+| **KYFI** | A Flutter personal finance app for income, expenses, budgets, bills, and shared costs. | 🟡 Slowing | Nov 12, 2026 | [Live](https://github.com/Kaiquann/kyfi-downloads/releases/latest) · [Case study](https://kleft.me/projects/kyfi) |
+| **EpiRead** | A full-stack ebook platform for publishing, discovering, and reading digital books. | 🟠 Quiet | Oct 28, 2026 | [Live](https://epiread.onrender.com) · [Code](https://github.com/Kaiquann/Epiread) |
+| **Hotel Platform** | A full-stack hotel web application with room search and online booking. | 🟠 Quiet | Oct 18, 2026 | [Live](https://hotel.kleft.me) · [Case study](https://kleft.me/projects/hotel) · [Code](https://github.com/Kaiquann/HotelReservationSystem) |
+
+<sub>Updated automatically. Status shows how recently each project got new code: 🟢 this week · 🟡 this month · 🟠 last 3 months · ⚪ older.</sub>
+<!-- live-projects:end -->
+
 ## Skills
 
 ### Frontend
