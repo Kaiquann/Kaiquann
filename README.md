@@ -64,8 +64,10 @@ November 2023 – January 2024 · Kuala Lumpur
 | --- | --- | --- |
 | [**EpiRead — Final-year project**](https://github.com/Kaiquann/Epiread) | ASP.NET | Built client-side and backend modules for author publishing, reader access, and discussion forums. |
 | [**Hotel Reservation System**](https://github.com/Kaiquann/HotelReservationSystem) | C#, ASP.NET | Developed guest-facing features and server-side logic for room browsing, availability checks, and online reservations in a two-person team. |
-| [**Furniture Shopping System**](https://github.com/Kaiquann/FurnitureShoppingSystem) | PHP | Built an e-commerce storefront for furniture shopping. |
-| **Music Instrument System** | Java | Developed backend functionality for administrator and customer modules. |
+| [**Furniture E-commerce Website**](https://github.com/Kaiquann/FurnitureShoppingSystem) | PHP | Built client-side and back-end modules for an online furniture store with a shopping cart, checkout, and a complete voucher system for discount codes, in a team project. |
+| **Face Recognition Door Access & Attendance** | IoT, Raspberry Pi, PHP | Team IoT project combining hardware and software: staff scan their face at the door to open it at check-in and check-out, and a PHP web panel controls the door and manages employees and attendance. |
+| **Japanese Society Website** | PHP | Team project: a student society website where members log in to see events, activities, and announcements, and admins manage the event pages. |
+| **Music Instrument System** | Java | Developed backend functionality for the administrator and customer modules of an online store for musical instruments and accessories. |
 | **Point-of-Sale System** | Java | Applied object-oriented programming principles to implement point-of-sale functionality. |
 | **Payroll System** | C | Contributed approximately 70% of the coding for employee records and salary management in a team project. |
 
